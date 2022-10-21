@@ -1,6 +1,6 @@
 # Custom Plotting Functionality
 
-## 2D Plot Defaults and Attributes
+## Defaults and Attributes
 
 ```python3
 default_plot_args = {
