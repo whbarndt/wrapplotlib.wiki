@@ -1,8 +1,6 @@
 Welcome to the wrapplotlib wiki!
 
-[Installation instructions](https://github.com/whbarndt/wrapplotlib#installation) are found in the main project README.
-
 ## How to Use
-```python
-import wrapplotlib as wrap
-```
+1. [Installation instructions](https://github.com/whbarndt/wrapplotlib#installation) are found in the main project README.
+2. `import wrapplotlib as wrap`
+3. Default arguments passed into a `plot()` function.
