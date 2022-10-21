@@ -1,4 +1,4 @@
-# Bar Chart Defaults and Attributes
+## Defaults and Attributes
 ```python3
 default_bar_args = {
     'figure_height': 8,
