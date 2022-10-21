@@ -1,4 +1,7 @@
-## Defaults and Attributes
+At the moment the Bar Chart is able to adjust these attributes of a plot and sets these defaults.
+
+## Attributes and Their Defaults:
+
 ```python3
 default_bar_args = {
     'figure_height': 8,
