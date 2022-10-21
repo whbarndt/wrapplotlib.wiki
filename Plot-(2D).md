@@ -1,4 +1,4 @@
-# Custom Plotting Functionality
+Currently the 2D plot is able to adjust these attributes of a plot and set the defaults to what you see in the dictionary:
 
 ## Defaults and Attributes
 
@@ -22,7 +22,3 @@ default_plot_args = {
     'transparent': False,
 }
 ```
-
-## Axis Labels
-
-## Font Size
