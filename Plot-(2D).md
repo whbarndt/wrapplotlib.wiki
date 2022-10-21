@@ -1,6 +1,6 @@
-Currently the 2D plot is able to adjust these attributes of a plot and set the defaults to what you see in the dictionary:
+At the moment the 2D plot is able to adjust these attributes of a plot and sets these defaults.
 
-## Defaults and Attributes
+## Attributes and Their Defaults:
 
 ```python3
 default_plot_args = {
